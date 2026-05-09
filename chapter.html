@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kapitel - Deutsch Lernen</title>
+  <meta name="description" content="Pelajari Bahasa Jerman dengan materi interaktif, latihan, dan video pembelajaran.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">DE</span>
+        <span class="logo-text">Deutsch Lernen</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Startseite</a>
+        <a href="index.html#chapters" class="nav-link">Kapitel</a>
+        <a href="index.html#about" class="nav-link">Über</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="chapter-page">
+    <!-- Chapter Hero -->
+    <section class="chapter-hero">
+      <div class="container">
+        <div class="chapter-hero-content">
+          <div class="chapter-hero-text">
+            <span class="section-badge" id="chapterBadge">Kapitel 1</span>
+            <h1 id="chapterTitle">Loading...</h1>
+            <p class="chapter-hero-subtitle" id="chapterSubtitle"></p>
+          </div>
+          <div class="chapter-nav-buttons">
+            <a href="#" class="btn-nav" id="prevChapterBtn" aria-label="Previous chapter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+              Zurück
+            </a>
+            <a href="#" class="btn-nav" id="nextChapterBtn" aria-label="Next chapter">
+              Weiter
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <section class="tabs-container">
+      <div class="container">
+        <div class="tabs-list">
+          <button class="tab-btn active" data-tab="lesson">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+            </svg>
+            Materialien
+          </button>
+          <button class="tab-btn" data-tab="practice">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+            </svg>
+            Übungs
+          </button>
+          <button class="tab-btn" data-tab="video">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/>
+              <rect x="2" y="6" width="14" height="12" rx="2"/>
+            </svg>
+            Videos
+          </button>
+        </div>
+
+        <!-- Lesson Tab Content -->
+        <div class="tab-content active" id="lesson-tab">
+          <div class="lesson-container" id="lessonContent">
+            <!-- Lesson content will be dynamically loaded -->
+          </div>
+        </div>
+
+        <!-- Practice Tab Content -->
+        <div class="tab-content" id="practice-tab">
+          <div class="quiz-container" id="quizContainer">
+            <!-- Quiz content will be dynamically loaded -->
+          </div>
+        </div>
+
+        <!-- Video Tab Content -->
+        <div class="tab-content" id="video-tab">
+          <div class="video-container" id="videoContainer">
+            <!-- Video content will be dynamically loaded -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">DE</span>
+            <span class="logo-text">Deutsch Lernen</span>
+          </a>
+          <p class="footer-tagline">Für indonesische Studenten</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>Kapitel</h4>
+            <ul>
+              <li><a href="chapter.html?id=1">Urlaub und Reisen</a></li>
+              <li><a href="chapter.html?id=2">Mein Traumzimmer</a></li>
+              <li><a href="chapter.html?id=3">Berufe und Zukunft</a></li>
+              <li><a href="chapter.html?id=4">Digitales Leben</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Externe Quellen</h4>
+            <ul>
+              <li><a href="https://www.goethe.de/ins/id/id/index.html" target="_blank" rel="noopener noreferrer">Goethe Institut</a></li>
+              <li><a href="https://learngerman.dw.com/id/overview" target="_blank" rel="noopener noreferrer">DW Learn German</a></li>
+              <li><a href="https://www.duolingo.com/course/de/en/Learn-German" target="_blank" rel="noopener noreferrer">Duolingo German</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Deutsch Lernen. Für indonesische Studenten.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
